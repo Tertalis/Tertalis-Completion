@@ -57,12 +57,16 @@ the Completion workstream.
 
 ## Shared cross-repository coordination
 
-This repository participates in the single Tertalis development
-coordination system; the copied `ai-workflow/` tree here is not an active
-independent inbox. Until the approved cross-repository backend cutover,
-the authoritative file-based protocol, inbox and workstream state remain
-on branch `actant-integration` in
-[EnterTheNameHere/Turnix](https://github.com/EnterTheNameHere/Turnix/tree/actant-integration).
+This repository participates in the shared Tertalis development coordination
+system. The sole canonical protocol, inbox and workstream state reside in
+[Tertalis/AI-Workflow@integration](https://github.com/Tertalis/AI-Workflow/tree/integration/ai-workflow).
+Local `ai-workflow/` files are routing stubs, not operational records.
+Consult the canonical index and protocol before claiming ownership or
+making coordinated changes.
+
+The clone command above checks out the default `main` snapshot. For ordinary
+authorized development, clone with `--branch integration` instead.
+Modification of `main` requires explicit user authorization.
 
 Read [AGENTS.md](AGENTS.md) before using coding agents or coordinating
 implementation. A platform revision must be adopted through an
