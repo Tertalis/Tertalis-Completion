@@ -1,5 +1,16 @@
 # AI agent entry point — Tertalis Completion
 
+## Current development routing (independent of this source revision)
+
+`main` is the world-facing snapshot, not the default development branch.
+Use `integration` for ordinary authorized development. Do not implement on
+`main` merely because it is the GitHub default branch.
+The sole shared coordination authority is [Tertalis/AI-Workflow@integration](https://github.com/Tertalis/AI-Workflow/tree/integration/ai-workflow).
+Read its current index and protocol explicitly before acting; obey its current
+cutover status. Local historical coordination records and old freeze/routing
+instructions are not operational authority. The remaining setup and source
+instructions below describe this checkout, not the latest development revision.
+
 This repository is the prospective Completion application workstream
 and an imported snapshot of the Tertalis platform. There is not yet an
 implemented Completion AppPack, VS Code extension or application launcher.
@@ -9,10 +20,10 @@ Do not present it as runnable end-user completion software.
 
 1. Read [README.md](README.md) and [SETUP.md](SETUP.md).
 2. Read the canonical
-   [coordination index](https://github.com/EnterTheNameHere/Turnix/blob/actant-integration/ai-workflow/index.txt)
+   [coordination index](https://github.com/Tertalis/AI-Workflow/blob/integration/ai-workflow/index.txt)
    and
-   [protocol](https://github.com/EnterTheNameHere/Turnix/blob/actant-integration/ai-workflow/coordination-protocol.txt).
-3. On that canonical `actant-integration` ref, review
+   [protocol](https://github.com/Tertalis/AI-Workflow/blob/integration/ai-workflow/coordination-protocol.txt).
+3. On that canonical `Tertalis/AI-Workflow` `integration` ref, review
    `ai-workflow/handoff/completion-thread.txt`,
    `ai-workflow/state/completion.txt`, current assignments and inbox,
    before acquiring any ownership claim.
